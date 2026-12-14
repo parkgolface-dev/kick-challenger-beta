@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "0.12.0-beta",
- "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.12.0-beta.apk",
- "sha256": "7913adeb02dbfc6a84a9bfa766cf3ea98ba2b7eac481606471aad7b573e4f527",
- "notes": "시험 목록에 센서 등록·영상 저장 추가, 결과에서 영상 보기, 앱이 뒤로 갔다 와도 영상이 기록에 남음, 다시 측정 때 등록 센서 다시 잇기"
+ "versionCode": 13,
+ "versionName": "0.13.0-beta",
+ "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.13.0-beta.apk",
+ "sha256": "395bfeb636f3cddde7c846805ea9c69caccb108202956d92ccb6d329db2bafd0",
+ "notes": "영상으로 다시 재기 2단계 — 큰 분석 모델(처음 한 번 내려받음)로 녹화본·슬로우 영상의 모든 장을 분석, 첫 화면 「영상 파일로 재기」"
 }
