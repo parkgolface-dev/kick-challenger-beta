@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "0.13.0-beta",
- "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.13.0-beta.apk",
- "sha256": "395bfeb636f3cddde7c846805ea9c69caccb108202956d92ccb6d329db2bafd0",
- "notes": "영상으로 다시 재기 2단계 — 큰 분석 모델(처음 한 번 내려받음)로 녹화본·슬로우 영상의 모든 장을 분석, 첫 화면 「영상 파일로 재기」"
+ "versionCode": 14,
+ "versionName": "0.14.0-beta",
+ "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.14.0-beta.apk",
+ "sha256": "bf8a13e2771c702fff73dbecc756e3eda7763c22789ecf43f63dcf6a925a199a",
+ "notes": "말로 시작: 자리에 서면 안내하고 「시작」이라고 말하면 측정을 시작합니다"
 }
