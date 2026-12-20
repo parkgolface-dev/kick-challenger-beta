@@ -1,0 +1,7 @@
+{
+ "versionCode": 1,
+ "versionName": "0.1.0-alpha",
+ "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/alpha/kick-challenger-alpha-0.1.0-alpha.apk",
+ "sha256": "b1ce38285bb685bc0871b28f5377496160becb826faaeae12eff742d71badec6",
+ "notes": "알파 첫 판: 베타에서 확인된 발차기 측정만(차는 발·발차기 시작·센서·기록)"
+}
