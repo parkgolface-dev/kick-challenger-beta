@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "0.14.0-beta",
- "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.14.0-beta.apk",
- "sha256": "bf8a13e2771c702fff73dbecc756e3eda7763c22789ecf43f63dcf6a925a199a",
- "notes": "말로 시작: 자리에 서면 안내하고 「시작」이라고 말하면 측정을 시작합니다"
+ "versionCode": 15,
+ "versionName": "0.15.0-beta",
+ "apkUrl": "https://parkgolface-dev.github.io/kick-challenger-beta/kick-challenger-beta-0.15.0-beta.apk",
+ "sha256": "a88c84a6861995d5e642e4aa2844a151f3116a2395d66353c4d60da6966bcc3d",
+ "notes": "새 빌드 도구(Shorebird 1.6.159·Flutter 3.50.3): 이 판부터 그림·글꼴도 업데이트로 바뀜, 기능 변화 없음"
 }
